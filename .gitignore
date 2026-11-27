@@ -87,3 +87,12 @@ desktop.ini
 htmlcov/
 test-results/
 playwright-report/
+
+# Temporary reports & test uploads
+*REPORT*.md
+*MANIFEST*.md
+*VERIFICATION*.md
+*AUDIT*.md
+test_upload*
+supbase/
+
